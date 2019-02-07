@@ -1,4 +1,4 @@
-My Master thesis: Native Language Identification Using English Texts
+My Master's thesis: Native Language Identification Using English Texts
 
 NLI is the task of predicting an author’s first language (L1) using only their writings in a second language (L2)
 
